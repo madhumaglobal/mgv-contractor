@@ -2,7 +2,7 @@
 
 MGV Contractor is a self-hosted application for contractors who quote, invoice, and track costs by client and site. You run it on your own server, keep client and site records in one place, and follow GST on quotations, invoices, payments, and expenses.
 
-The current release is **1.0.0**. It is built with PHP 8.1 and [CodeIgniter 3](https://codeigniter.com/).
+The current release is **0.1.0**. It is built with PHP 8.1 and [CodeIgniter 3](https://codeigniter.com/).
 
 ## What you can do
 

@@ -91,7 +91,7 @@ defined('EXIT__AUTO_MAX')      OR define('EXIT__AUTO_MAX', 125); // highest auto
 */
 defined('PRODUCT_NAME') OR define('PRODUCT_NAME', 'MGV Contractor');
 defined('PRODUCT_URL') OR define('PRODUCT_URL', 'https://madhumaglobal.com/open-source/mgv-contractor');
-defined('PRODUCT_VERSION') OR define('PRODUCT_VERSION', '1.0.0');
+defined('PRODUCT_VERSION') OR define('PRODUCT_VERSION', '0.1.0');
 defined('PRODUCT_REPO') OR define('PRODUCT_REPO', 'madhumaglobal/mgv-contractor');
 defined('PRODUCT_VENDOR_NAME') OR define('PRODUCT_VENDOR_NAME', 'Madhuma Global Ventures Private Limited');
 defined('PRODUCT_VENDOR_URL') OR define('PRODUCT_VENDOR_URL', 'https://madhumaglobal.com/');
