@@ -1,0 +1,41 @@
+# Secrets / local config
+.env
+CREDENTIALS.local.md
+*.local.md
+
+# Composer dependencies (restore with `composer install`; composer.lock is committed)
+/vendor/
+
+# Runtime data
+/writable/uploads/*
+!/writable/uploads/.htaccess
+!/writable/uploads/index.html
+!/writable/uploads/receipts/
+/writable/uploads/receipts/*
+!/writable/uploads/receipts/index.html
+!/writable/uploads/logo/
+/writable/uploads/logo/*
+!/writable/uploads/logo/index.html
+/writable/logs/*
+!/writable/logs/index.html
+/writable/sessions/*
+!/writable/sessions/index.html
+/writable/cache/*
+!/writable/cache/index.html
+/writable/updates/*
+!/writable/updates/index.html
+/writable/backups/*
+!/writable/backups/index.html
+/writable/installed.lock
+
+# Tooling
+/node_modules/
+/tests/node_modules/
+/tests/output/
+.DS_Store
+*.log
+__pycache__/
+
+# Local nginx workaround when docroot is project root (prefer public/)
+/index.php
+/assets

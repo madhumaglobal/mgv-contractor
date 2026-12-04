@@ -1,0 +1,17 @@
+Options -Indexes
+<IfModule mod_rewrite.c>
+	RewriteEngine On
+	# RewriteBase /    (uncomment and adjust if the app lives in a sub-folder)
+	RewriteCond %{REQUEST_FILENAME} !-f
+	RewriteCond %{REQUEST_FILENAME} !-d
+	RewriteRule ^(.*)$ index.php/$1 [L]
+</IfModule>
+<FilesMatch "(^\.|\.(env|md|lock|json|sql|ini)$)">
+	Require all denied
+</FilesMatch>
+
+# Upload limits. On PHP-FPM/CGI hosts (most cPanel servers) public/.user.ini
+# sets them. Only on Apache with mod_php, use these lines instead (they cause
+# a 500 error on PHP-FPM, so they are commented out):
+# php_value upload_max_filesize 6M
+# php_value post_max_size 8M

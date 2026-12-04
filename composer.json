@@ -1,0 +1,14 @@
+{
+    "name": "madhuma/site-billing-ci3",
+    "description": "Site-wise quotation, invoice and expense management (CodeIgniter 3)",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "dompdf/dompdf": "^3.0"
+    },
+    "config": {
+        "platform": {
+            "php": "8.1"
+        }
+    }
+}
